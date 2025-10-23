@@ -1,0 +1,15 @@
+# Compiled files
+*.exe
+*.out
+*.o
+*.obj
+
+# Build folders
+/build/
+bin/
+Debug/
+Release/
+
+# OS generated files
+.DS_Store
+Thumbs.db
